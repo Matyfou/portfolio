@@ -1,0 +1,91 @@
+        <div class="mainContainer">
+
+            <h1 class="pageTitle">Veille technologique</h1>
+
+            <div class="veilleContainer">
+
+                <h2 class="separator">Pourquoi je fais une veille</h2>
+                <p>
+                    La veille me permet de garder mes connaissances à jour, de repérer les évolutionsimportantes du métier.
+                    L'objectif n'est pas de tout lire, mais de suivre quelques sujets régulièrement et d'en tirer des idées utiles pour mes projets.
+                </p>
+                <p><strong>Objectif :</strong> actualiser mes connaissances en continu.</p>
+
+                <h2 class="separator">Sujet choisi</h2>
+                <h3>WebAssembly permet-il de rendre le web plus sobre en énergie, ou le problème vient-il surtout de la conception des applications ?</h3>
+                <p>
+                    J'ai choisi ce sujet parce que j'aime quand le code touche de près au matériel de l'ordinateur, en réduisant les couches d'abstraction. La technologie WebAssembly permet cela, même sur le web.
+                    Ce thème me permet de croiser performance web, consommation des ressources et bonnes pratiques de développement.
+                </p>
+                <ul>
+                    <li><strong>Ce que je cherche à comprendre : </strong>Quand Wasm apporte un vrai gain, et quand il ajoute de la complexité</li>
+                    <li><strong>Angle : </strong>Sobriété numérique, performance web, écoconception</li>
+                    <li><strong>Période suivie : </strong>2025 — Aujourd'hui</li>
+                </ul>
+
+                <h2 class="separator">Comment je suis cette veille</h2>
+                <p>
+                    <strong>Sources :</strong> web.dev, V8, Mozilla Hacks, GreenIT.fr, CERT-FR, CNIL,
+                    Next, LinuxFr, The Register, Simon Willison.
+                    <strong>Rythme :</strong> survol régulier, sélection de quelques articles, synthèse mensuelle.
+                    <strong>Tri :</strong> je garde les informations vérifiables qui apportent du concret : mesure, faille, outil, changement technique.
+                </p>
+
+                <h2 class="separator">Articles suivis</h2>
+                <p>Quelques articles représentatifs.</p>
+
+                <div class="veilleArticlesContainer">
+
+                    <div class="project-glow">
+                        <a class="project" href="https://simonwillison.net/2026/Dec/4/datasette-lite/" target="_blank" rel="noopener noreferrer">
+                            <img loading="lazy" decoding="async" class="veilleLogo" src="assets/images/Veille/simonwillison.svg" alt="Logo Simon Willison" height="30">
+                            <p class="veilleArticleMeta">04/12/2026 · Simon Willison · Web / Wasm</p>
+                            <h3>Datasette in WebAssembly using Datasette Lite</h3>
+                            <p>Datasette Lite exécute l'application serveur Datasette entièrement dans le navigateur, via Pyodide et WebAssembly.</p>
+                            <p class="veilleArticleWhy"><strong>Intérêt :</strong> calcul local, zéro serveur dédié.</p>
+                        </a>
+                    </div>
+
+                    <div class="project-glow">
+                        <a class="project" href="https://hacks.mozilla.org/2026/02/making-webassembly-a-first-class-language-on-the-web/" target="_blank" rel="noopener noreferrer">
+                            <img loading="lazy" decoding="async" class="veilleLogo" src="assets/images/Veille/mozilla-hacks.svg" alt="Logo Mozilla Hacks" height="30">
+                            <p class="veilleArticleMeta">26/02/2026 · Mozilla Hacks · Web / Wasm</p>
+                            <h3>Why is WebAssembly a second-class language on the web?</h3>
+                            <p>Ryan Hunt explique pourquoi Wasm reste dépendant du glue code JavaScript : chargement, accès aux API web, coût des appels.</p>
+                            <p class="veilleArticleWhy"><strong>Intérêt :</strong> jusqu'à 45 % de temps gagné sur les opérations DOM sans glue code. La limite vient de l'intégration, pas du moteur.</p>
+                        </a>
+                    </div>
+
+                    <div class="project-glow">
+                        <a class="project" href="https://hacks.mozilla.org/2026/02/launching-interop-2026" target="_blank" rel="noopener noreferrer">
+                            <img loading="lazy" decoding="async" class="veilleLogo" src="assets/images/Veille/mozilla-hacks.svg" alt="Logo Mozilla Hacks" height="30">
+                            <p class="veilleArticleMeta">12/02/2026 · Mozilla Hacks · Standardisation</p>
+                            <h3>Launching Interop 2026</h3>
+                            <p>Le groupe Interop retient la JavaScript Promise Integration pour Wasm parmi les zones prioritaires de l'année.</p>
+                            <p class="veilleArticleWhy"><strong>Intérêt :</strong> du code C/C++ écrit en synchrone peut attendre des promesses sans réécriture.</p>
+                        </a>
+                    </div>
+
+                    <div class="project-glow">
+                        <a class="project" href="https://v8.dev/blog/wasm-speculative-optimizations" target="_blank" rel="noopener noreferrer">
+                            <img loading="lazy" decoding="async" class="veilleLogo" src="assets/images/Veille/v8-blog.svg" alt="Logo V8" height="30">
+                            <p class="veilleArticleMeta">24/06/2025 · V8 Blog · Moteur / Perf</p>
+                            <h3>Speculative Optimizations for WebAssembly using Deopts and Inlining</h3>
+                            <p>Chrome M137 combine inlining spéculatif de call_indirect et support de la déoptimisation pour Wasm.</p>
+                            <p class="veilleArticleWhy"><strong>Intérêt :</strong> le moteur parie sur le code chaud puis revient en arrière, comme pour le JavaScript.</p>
+                        </a>
+                    </div>
+
+
+                </div>
+
+                <h2 class="separator">Ce que ça m'apporte</h2>
+                <p>
+                    Cette veille m'aide à prendre du recul, à comparer les sources et à actualiser mes connaissances
+                    sur des sujets qui évoluent vite. Elle me sert aussi à faire des choix techniques plus réfléchis.
+                </p>
+
+            </div>
+
+            <a href="/contact" class="nextPageButton" data-link>Contact ></a>
+        </div>

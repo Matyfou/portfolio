@@ -645,3 +645,29 @@ footer{
         margin: 0;
     }
 }
+
+/* --- Veille --- */
+
+.veilleContainer { padding: 0 2%; }
+
+.veilleArticlesContainer
+{
+    display: flex;
+    gap: 30px;
+    align-items: flex-start;
+    padding: 10px 0 35px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+}
+
+.veilleArticlesContainer .project-glow
+{
+    flex: 0 0 380px;
+    margin-bottom: 0;
+    scroll-snap-align: start;
+}
+
+.veilleArticleMeta { margin: 0 0 8px; color: var(--bright-color); font-size: 13px; }
+.veilleArticleWhy { font-size: 14px; opacity: .8; }
+.veilleLogo { display: block; height: 30px; width: auto; max-width: 100%; margin: 0 0 14px; }
+.project[href] { display: block; text-decoration: none; }
